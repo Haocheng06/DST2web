@@ -23,7 +23,7 @@ public class VisitorCounterServlet extends HttpServlet {
             count = 0;
         }
 
-        count = count + 1;
+        count = count + 2;   // Week 4: modified behavior
         context.setAttribute("visitorCount", count);
 
         response.setContentType("text/html;charset=UTF-8");
@@ -31,10 +31,11 @@ public class VisitorCounterServlet extends HttpServlet {
 
         out.println("<!DOCTYPE html>");
         out.println("<html>");
-        out.println("<head><title>Visitor Counter</title></head>");
+        out.println("<head><title>Week 4 Visitor Counter</title></head>");
         out.println("<body>");
-        out.println("<h1>Visitor Counter</h1>");
+        out.println("<h1>Week 4 Visitor Counter</h1>");
         out.println("<p>Current count: " + count + "</p>");
+        out.println("<p>Each refresh increases the counter by 2.</p>");
         out.println("</body>");
         out.println("</html>");
 
